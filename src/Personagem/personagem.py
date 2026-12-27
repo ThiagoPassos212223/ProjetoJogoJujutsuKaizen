@@ -20,6 +20,12 @@ class Personagem:
         self.lista_shikigamis = []
         self.lista_movimentos = []
         self.lista_expansoes = []
+    
+    def get_id(self) -> int:
+        return self.id
+    
+    def get_nome(self) -> str:
+        return self.nome
 
     def get_vida(self) -> int:
         return self.vida
